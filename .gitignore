@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local database
+*.db
+
+# Node
+node_modules/
+dist/
+
+# Secrets and editor files
+.env
+.env.*
+.DS_Store
+
+# Personal documents (contain phone and email)
+*.pdf
